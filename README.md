@@ -67,11 +67,4 @@ The experimental analysis confirms that AES demonstrates a strong avalanche effe
 
 ---
 
-## Future Work
 
-Future extensions of this project could include:
-
-- Comparing avalanche effects across different block ciphers
-- Analyzing avalanche properties across AES rounds
-- Implementing additional cryptographic security evaluation metrics
-- Developing automated tools for cryptographic security analysis
